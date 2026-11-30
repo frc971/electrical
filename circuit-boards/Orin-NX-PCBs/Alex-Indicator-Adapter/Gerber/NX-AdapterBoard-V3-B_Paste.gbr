@@ -1,0 +1,22 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,9.0.3*%
+%TF.CreationDate,2025-08-23T14:32:24-07:00*%
+%TF.ProjectId,NX-AdapterBoard-V3,4e582d41-6461-4707-9465-72426f617264,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Paste,Bot*%
+%TF.FilePolarity,Positive*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 9.0.3) date 2025-08-23 14:32:24*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%ADD10R,1.651000X5.334000*%
+G04 APERTURE END LIST*
+D10*
+%TO.C,J11*%
+X70749099Y-84427600D03*
+X68209099Y-84427600D03*
+X65669099Y-84427600D03*
+%TD*%
+M02*
